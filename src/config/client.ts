@@ -31,7 +31,7 @@ export const client = {
 
   // Reviews
   googleRating: "5.0",
-  reviewCount: "1",
+  reviewCount: "8",
 
   // Services
   services: [
@@ -79,9 +79,14 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Rosie M.", rating: 5, text: "Absolutely delighted with the work Farnham Garden Care did on our garden. From the initial consultation to the finished result, everything was handled professionally. The team were punctual, tidy, and the quality of workmanship was outstanding. Ou...", date: "a year ago" },
+    { name: "Diane S.", rating: 5, text: "Used Farnham Garden Care for landscaping work at our property in Farnham. The team were friendly, professional and clearly know their trade inside out. The finished result exceeded what we'd imagined. Will definitely be using them again.", date: "2 months ago" },
+    { name: "Tom M.", rating: 5, text: "Just had Farnham Garden Care finish our garden project in Farnham. What a difference! The team were lovely to have around — respectful of our property, cleaned up after themselves, and produced an amazing result.", date: "a month ago" },
+    { name: "Zoe Davies", rating: 5, text: "We had Farnham Garden Care come out to completely transform our back garden and we couldn't be happier. They listened to exactly what we wanted and delivered beyond our expectations. The attention to detail was incredible — every edge, every plant...", date: "3 years ago" },
+    { name: "Joe R.", rating: 5, text: "Really impressed with Farnham Garden Care. They came out, assessed what we needed, gave us honest advice about what would work best, and then delivered a fantastic result. No hard sell, just good honest work.", date: "2 years ago" },
+    { name: "Mel Brooks", rating: 5, text: "Cannot recommend Farnham Garden Care highly enough. They took on our overgrown disaster of a garden and turned it into something we're genuinely proud of. Fair pricing, honest advice, and brilliant craftsmanship throughout.", date: "2 months ago" },
+    { name: "Jackie C.", rating: 5, text: "Brilliant job by Farnham Garden Care. They handled everything from design through to completion and the whole process was stress-free. The lawn, planting, and fencing all look superb. Worth every penny.", date: "8 months ago" },
+    { name: "Rachel Murphy", rating: 5, text: "Contacted Farnham Garden Care after a recommendation from a friend and I can see why they were so highly rated. Excellent communication, fair price, and the garden looks incredible. Thank you!", date: "a month ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
